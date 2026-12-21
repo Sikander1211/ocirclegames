@@ -145,5 +145,18 @@
         "style": "accent"
       }
     ]
+  },
+  {
+    "id": "game_mxx5mw7b562bm",
+    "name": "Mafia",
+    "description": "Offline 3D city shooter, car driving & story missions. Open World Game",
+    "icon": "images/mafia.png",
+    "links": [
+      {
+        "label": "Play Store",
+        "url": "https://play.google.com/store/apps/details?id=com.ocirclegames.mafia.openworld.war",
+        "style": ""
+      }
+    ]
   }
 ]
